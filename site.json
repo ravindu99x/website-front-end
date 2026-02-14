@@ -1,0 +1,233 @@
+{
+  "meta": {
+    "title": "SpoolBear — Turning digital designs into real-world solutions",
+    "language": "en"
+  },
+  "assets": {
+    "fonts": [
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": true
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://fonts.googleapis.com/css2?family=Faculty+Glyphic:wght@400;500;600;700;800;900&display=swap"
+      }
+    ]
+  },
+  "nav": {
+    "brand": { "label": "SpoolBear", "href": "#top", "ariaLabel": "SpoolBear home" },
+    "links": [
+      { "label": "Home", "href": "#top", "active": true },
+      { "label": "Shop", "href": "shop.html" },
+      { "label": "Print", "href": "print.html" },
+      { "label": "Design", "href": "design.html" },
+      { "label": "About", "href": "#about" },
+      { "label": "Blog", "href": "#blog" },
+      { "label": "Contact", "href": "#contact" }
+    ]
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "id": "top",
+      "cta": {
+       "label": "Let's get started",
+       "href":"print.html"
+      },
+
+      "titleParts": [
+        { "text": "Turning " },
+        { "text": " digital designs ", "class": "hero-strong" },
+        { "text": "into " },
+        { "text": " real-world ", "class": "big" },
+        { "text": "solutions." }
+      ],
+      "media": {
+        "primary": { "src": "3D_Printer(Home).png", "alt": "3D printer" },
+        "secondary": { "src": "brushstroke.png", "alt": "3D printed part", "class": "secondary" }
+      }
+      
+    },
+    
+    {
+      "type": "decision",
+      "id": "decision",
+      "titleHtml": "Turn Your Ideas<br />Into Reality with 3D Printing",
+      "sub": "Start by telling us one thing:",
+      "question": "Do you already have a 3D design?",
+      "actions": [
+        { "label": "Yes, I Have a 3D Design", "href": "print.html" },
+        { "label": "No, I Need a Design", "href": "design.html" }
+      ]
+    },
+    {
+      "type": "how",
+      "id": "how",
+      "title": "How It Works?",
+      "steps": [
+        {
+          "iconWrapClass": "how-icon icon-upload",
+          "icon": { "src": "Home_Page_03(Upload_Icon).png", "alt": "", "ariaHidden": true },
+          "title": "Upload and Describe",
+          "textHtml": "Upload your 3D design file, or<br />tell us about your idea<br />if you don’t have a design yet."
+        },
+        {
+          "iconWrapClass": "how-icon icon-quote",
+          "icon": { "src": "Home_Page_03(Quote_Icon).png", "alt": "", "ariaHidden": true },
+          "title": "Get an Instant Quote",
+          "textHtml": "Our system automatically analyzes<br />your request and generates<br />a real-time quotation"
+        },
+        {
+          "iconWrapClass": "how-icon icon-delivery",
+          "icon": { "src": "Home_Page_03(print_and_Delivery).png", "alt": "", "ariaHidden": true },
+          "title": "Print & Deliver",
+          "textHtml": "Once confirmed, we manufacture<br />your part with care and<br />deliver it to you."
+        }
+      ]
+    },
+    {
+      "type": "prints",
+      "id": "prints",
+      "title": "WHAT WE CAN PRINT?",
+      "rows": [
+        {
+          "direction": "right",
+          "ariaLabel": "Examples of prints row 1",
+          "cards": [
+            { "src": "p1.png", "alt": "Printed item 1" },
+            { "src": "p2.png", "alt": "Printed item 2" },
+            { "src": "p3.png", "alt": "Printed item 3" },
+            { "src": "p4.png", "alt": "Printed item 4" },
+            { "src": "p5.png", "alt": "Printed item 5" },
+            { "src": "p6.png", "alt": "Printed item 6" }
+          ]
+        },
+        {
+          "direction": "left",
+          "ariaLabel": "Examples of prints row 2",
+          "cards": [
+            { "src": "p7.png", "alt": "Printed item 7" },
+            { "src": "p8.png", "alt": "Printed item 8" },
+            { "src": "p9.png", "alt": "Printed item 9" },
+            { "src": "p10.png", "alt": "Printed item 10" },
+            { "src": "p11.png", "alt": "Printed item 11" },
+            { "src": "p12.png", "alt": "Printed item 12" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "why",
+      "id": "why",
+      "title": "WHY CHOOSE US?",
+      "cards": [
+        {
+          "iconWrapClass": "why-icon why-icon-instant",
+          "icon": { "src": "quote.png", "alt": "", "ariaHidden": true },
+          "headingHtml": "Instant<br />Quotation",
+          "textHtml": "Get a real-time price<br />the moment you<br />upload your design or<br />request a print."
+        },
+        {
+          "iconWrapClass": "why-icon why-icon-design",
+          "icon": { "src": "design.png", "alt": "", "ariaHidden": true },
+          "headingHtml": "Design +<br />Print",
+          "textHtml": "From idea to<br />finished part —<br />everything handled<br />in one place."
+        },
+        {
+          "iconWrapClass": "why-icon why-icon-quality",
+          "icon": { "src": "quality.png", "alt": "", "ariaHidden": true },
+          "headingHtml": "Reliable<br />Quality",
+          "textHtml": "Accurate prints<br />made for both<br />functional and<br />visual use."
+        },
+        {
+          "iconWrapClass": "why-icon why-icon-pricing",
+          "icon": { "src": "price.png", "alt": "", "ariaHidden": true },
+          "headingHtml": "Transparent<br />Pricing",
+          "textHtml": "Clear pricing<br />with no hidden<br />costs or<br />surprises."
+        },
+        {
+          "iconWrapClass": "why-icon why-icon-support",
+          "icon": { "src": "support.png", "alt": "", "ariaHidden": true },
+          "headingHtml": "Local<br />Support",
+          "textHtml": "Fast, reliable<br />help whenever<br />you need<br />assistance."
+        }
+      ]
+    },
+
+    {
+      "id": "no-design",
+      "type": "noDesignCta",
+      "title": "No Design? No Worries!",
+      "subtitle": "Our Bear Workers here to help.",
+      "paragraphs": [
+        "If you don’t have a 3D design file, you can still start your project with us.",
+        "Simply share your idea, sketch, reference image, or explain what you need.",
+        "Our design team will convert your concept into a proper",
+        "3D model that’s ready for printing.",
+        "You’ll be able to review the design before we move forward with printing."
+      ],
+      "closingLine": "You bring the idea — we handle the design and printing."
+    },
+
+    {
+      "type": "noDesign",
+      "title": "No Design? No Worries!",
+      "subtitle": "Our Bear Workers here to help.",
+      "paragraphs": [
+        "If you don’t have a 3D design file, you can still start your project with us.",
+        "Simply share your idea, sketch, reference image, or explain what you need.",
+        "Our design team will convert your concept into a proper 3D model that’s ready for printing.",
+        "You’ll be able to review the design before we move forward with printing."
+      ],
+      "closingLine": "You bring the idea — we handle the design and printing."
+    },
+    
+    {
+      "type": "footer",
+      "id": "contact",
+      "backgroundImage": "footer.png",
+      "columns": [
+        {
+          "title": "SUPPORT",
+          "links": [
+            { "label": "Help Center", "href": "#help" },
+            { "label": "Contact Us", "href": "#contact" },
+            { "label": "How to Order", "href": "#how" }
+          ]
+        },
+        {
+          "title": "SERVICES",
+          "links": [
+            { "label": "3D Printing", "href": "#print" },
+            { "label": "Design Services", "href": "#design" }
+          ]
+        },
+        {
+          "title": "COMPANY",
+          "links": [
+            { "label": "About Us", "href": "#about" },
+            { "label": "Blog", "href": "#blog" },
+            { "label": "Terms & Privacy", "href": "#terms" }
+          ]
+        },
+        {
+          "title": "CONTACT",
+          "class": "footer-contact",
+          "links": [
+            { "label": "info@spoolbear.com", "href": "mailto:info@spoolbear.com" },
+            { "label": "+94 123 456 7890", "href": "tel:+941234567890" }
+          ]
+        }
+      ],
+      "bottom": {
+        "brand": "SpoolBear"
+      }
+    }
+  ]
+}

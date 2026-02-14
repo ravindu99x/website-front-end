@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "SpoolBear — Print",
+    "language": "en"
+  },
+  "assets": {
+    "fonts": []
+  },
+  "nav": {
+    "brand": { "label": "SpoolBear", "href": "index.html", "ariaLabel": "Home" },
+    "links": [
+      { "label": "HOME", "href": "index.html" },
+      { "label": "SHOP", "href": "shop.html" },
+      { "label": "PRINT", "href": "print.html", "active": true },
+      { "label": "DESIGN", "href": "design.html" },
+      { "label": "ABOUT", "href": "about.html" },
+      { "label": "BLOG", "href": "blog.html" },
+      { "label": "CONTACT", "href": "contact.html" }
+    ]
+  },
+  "sections": [
+    {
+      "type": "printHero",
+      "id": "print-hero",
+      "title": "Have a 3D Design Ready?",
+      "lead": "Perfect!",
+      "sub": "If you already have a 3D model, we can bring it to life.",
+      "sectionTitle": "What we do for you:",
+      "steps": [
+        { "title": "Share your 3D design or project details, and our team will carefully review your requirement." },
+        { "title": "We’ll get back to you with a detailed quotation as soon as possible." }
+      ],
+      "cta": { "label": "Upload your design" },
+      "upload": {
+        "title": "Upload files",
+        "hint": "Accepted: ZIP, STL, STEP, IGES, OBJ, 3MF, CAD files, etc. (Max 50MB)",
+        "submitLabel": "Send files",
+        "apiUrl": "http://localhost:3000/api/print-uploads"
+      }
+    }
+  ],
+  "footer": {
+    "type": "footer",
+    "backgroundImage": "./footer.png",
+    "columns": [
+      { "title": "SUPPORT", "links": [{ "label": "Help Center", "href": "#" }, { "label": "Contact Us", "href": "#" }, { "label": "How to Order", "href": "#" }] },
+      { "title": "SERVICES", "links": [{ "label": "3D Printing", "href": "print.html" }, { "label": "Design Services", "href": "design.html" }] },
+      { "title": "COMPANY", "links": [{ "label": "About Us", "href": "about.html" }, { "label": "Blog", "href": "blog.html" }, { "label": "Terms & Privacy", "href": "#" }] },
+      { "title": "CONTACT", "links": [{ "label": "info@spoolbear.com", "href": "mailto:info@spoolbear.com" }, { "label": "+94 123 456 7890", "href": "#" }] }
+    ],
+    "bottom": { "brand": "SpoolBear" }
+  }
+}
